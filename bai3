@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Laptop Lenovo i5</title>
+
+    <style>
+      body {
+        background-color: #dcdcdc;
+        font-family: Arial;
+      }
+
+      #main {
+        width: 800px;
+        margin: auto;
+        border: 4px solid red;
+        padding: 5px;
+        background-color: white;
+      }
+
+      #logo {
+        height: 70px;
+        border: 3px solid red;
+        margin-bottom: 5px;
+        background-color: #f5f5f5;
+      }
+
+      #logo h1 {
+        color: green;
+        text-align: center;
+        line-height: 70px;
+      }
+
+      .menu {
+        height: 40px;
+        border: 3px solid red;
+        margin-bottom: 5px;
+        background-color: green;
+        text-align: center;
+        line-height: 40px;
+      }
+
+      .menu a {
+        color: white;
+        text-decoration: none;
+        margin: 20px;
+        font-weight: bold;
+      }
+
+      .product {
+        display: flex;
+        border: 3px solid red;
+        padding: 5px;
+        margin-bottom: 5px;
+        background-color: #eeeeee;
+      }
+
+      .left {
+        width: 48%;
+        border: 4px solid #00cc66;
+        margin-right: 10px;
+        text-align: center;
+        padding: 10px;
+        background-color: white;
+      }
+
+      .left img {
+        width: 300px;
+        height: 220px;
+      }
+
+      .right {
+        width: 48%;
+        border: 4px solid #00cc66;
+        padding: 10px;
+        background-color: white;
+      }
+
+      .right h2 {
+        color: green;
+        text-align: center;
+      }
+
+      .right table {
+        width: 100%;
+        font-size: 18px;
+      }
+
+      .right td {
+        padding: 5px;
+      }
+
+      .footer {
+        height: 100px;
+        border: 3px solid red;
+        background-color: blue;
+      }
+
+      .footer p {
+        color: white;
+        text-align: center;
+        line-height: 100px;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="main">
+      <div id="logo">
+        <h1>LAPTOP LENOVO i5</h1>
+      </div>
+
+      <div class="menu">
+        <a href="#">Trang chủ</a>
+        <a href="#">Chi tiết sản phẩm</a>
+      </div>
+
+      <div class="product">
+        <div class="left">
+          <img src="1/tải xuống.jpg" />
+        </div>
+
+        <div class="right">
+          <h2>THÔNG SỐ KỸ THUẬT</h2>
+
+          <table>
+            <tr>
+              <td>CPU</td>
+              <td>Intel Core i5</td>
+            </tr>
+
+            <tr>
+              <td>RAM</td>
+              <td>16GB DDR4</td>
+            </tr>
+
+            <tr>
+              <td>Ổ cứng</td>
+              <td>SSD 512GB</td>
+            </tr>
+
+            <tr>
+              <td>VGA</td>
+              <td>Intel Iris Xe Graphics</td>
+            </tr>
+
+            <tr>
+              <td>Màn hình</td>
+              <td>15.6 inch Full HD</td>
+            </tr>
+
+            <tr>
+              <td>Wireless</td>
+              <td>WiFi + Bluetooth</td>
+            </tr>
+
+            <tr>
+              <td>Pin</td>
+              <td>6 Cell</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="footer">
+        <p>© 2026 - Trang sản phẩm của Nguyễn Trung Kiên</p>
+      </div>
+    </div>
+  </body>
+</html>
